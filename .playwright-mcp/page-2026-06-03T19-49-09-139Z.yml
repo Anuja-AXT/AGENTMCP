@@ -1,0 +1,663 @@
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img
+            - generic: Limited Time — Free
+          - button "Dismiss popup":
+            - img
+        - generic:
+          - heading "Join Our Academy & Unlock 2 Premium Courses — FREE" [level=3]:
+            - text: Join Our Academy & Unlock
+            - text: 2 Premium Courses — FREE
+          - paragraph: Sign up once. No credit card. Instant access.
+        - list:
+          - listitem:
+            - img
+            - generic: Java Design Patterns for Test Framework
+          - listitem:
+            - img
+            - generic: SDET/QA Automation Interview Kit + Java Logic Programs
+        - link "Sign Up Free →":
+          - /url: https://courses.rahulshettyacademy.com/sign_up
+        - paragraph: Usually $197 · Now completely FREE
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e6]:
+        - generic:
+          - link "Rahul Shetty Academy":
+            - /url: /
+            - img "Rahul Shetty Academy"
+        - generic [ref=e7]:
+          - link "All-Access" [ref=e8] [cursor=pointer]:
+            - /url: /all-access-subscription
+            - img [ref=e9]
+            - text: All-Access
+          - link "Courses" [ref=e11] [cursor=pointer]:
+            - /url: /course-library
+            - img [ref=e12]
+            - text: Courses
+          - link "Mentorship" [ref=e14] [cursor=pointer]:
+            - /url: /mentorship
+            - img [ref=e15]
+            - text: Mentorship
+          - link "Career Accelerator (Job-Oriented) NEW" [ref=e20] [cursor=pointer]:
+            - /url: /qa-career-accelerator-job-ready
+            - img [ref=e21]
+            - generic [ref=e24]:
+              - generic [ref=e25]: Career Accelerator
+              - generic [ref=e26]: (Job-Oriented)
+            - generic [ref=e27]: NEW
+          - link "Practice Apps" [ref=e28] [cursor=pointer]:
+            - /url: /practice
+            - img [ref=e29]
+            - text: Practice Apps
+          - link "QA Jobs" [ref=e33] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+            - img [ref=e34]
+            - generic [ref=e37]: QA Jobs
+        - generic [ref=e38]:
+          - button "Contact" [ref=e39] [cursor=pointer]:
+            - img [ref=e40]
+            - text: Contact
+            - img [ref=e43]
+          - link "Sign Up" [ref=e45] [cursor=pointer]:
+            - /url: https://courses.rahulshettyacademy.com/sign_up
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - img [ref=e48]
+        - generic [ref=e54]: Latest
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - generic [ref=e58]: ◆
+          - generic [ref=e59]:
+            - text: "🎤 New: QA Career Guidance Talk by Rahul Shetty — 3 hours of career strategy, AI era frameworks, and a 2026 roadmap."
+            - link "Watch Now" [ref=e60] [cursor=pointer]:
+              - /url: /qa-career-guidance-talk
+        - generic [ref=e61]:
+          - generic [ref=e62]: ◆
+          - generic [ref=e63]: "🚀 Just Released: New K6 Performance Testing Masterclass is now live- Checkout in Course library"
+        - generic [ref=e64]:
+          - generic [ref=e65]: ◆
+          - generic [ref=e66]:
+            - text: "💼 Get Shortlisted by Recruiters: Take QA skill assessments on"
+            - link "TechSmartHire" [ref=e67] [cursor=pointer]:
+              - /url: https://techsmarthire.com
+            - text: and unlock real job opportunities
+        - generic [ref=e68]:
+          - generic [ref=e69]: ◆
+          - generic [ref=e70]:
+            - text: "🧪 New Automation Playground: Practice Web & API Automation on our"
+            - link "Full Stack Event Hub demo application" [ref=e71] [cursor=pointer]:
+              - /url: https://eventhub.rahulshettyacademy.com/
+        - generic [ref=e72]:
+          - generic [ref=e73]: ◆
+          - generic [ref=e74]: "🤖 Agentic AI is here: Claude Code-powered QA workflows now covered in the Gen AI & AI Agents Testing course — watch the new additions."
+        - generic [ref=e75]:
+          - generic [ref=e76]: ◆
+          - generic [ref=e77]: 🔥 ISTQB AI Testing course crosses 1,500 students in just 14 days — Surge in demand for Certs
+        - generic [ref=e78]:
+          - generic [ref=e79]: ◆
+          - generic [ref=e80]:
+            - text: "🎓 Limited-Time Access: Unlock 40+ QA & AI courses with"
+            - link "All-Access Membership" [ref=e81] [cursor=pointer]:
+              - /url: /all-access-subscription
+            - text: for just $99
+        - generic [ref=e82]:
+          - generic [ref=e83]: ◆
+          - generic [ref=e84]: "📈 Playwright Surge is Real: Learning consumption has increased by 250%+ in the last quarter"
+        - generic [ref=e85]:
+          - generic [ref=e86]: ─ ─ ─ ─ ─
+          - generic [ref=e87]:
+            - text: 📬 That's all for now —
+            - link "Subscribe to our Newsletter" [ref=e88] [cursor=pointer]:
+              - /url: https://courses.rahulshettyacademy.com/sign_up
+            - text: and get updates like these once a month.
+        - generic [ref=e89]:
+          - generic [ref=e90]: ◆
+          - generic [ref=e91]:
+            - text: "🎤 New: QA Career Guidance Talk by Rahul Shetty — 3 hours of career strategy, AI era frameworks, and a 2026 roadmap."
+            - link "Watch Now" [ref=e92] [cursor=pointer]:
+              - /url: /qa-career-guidance-talk
+        - generic [ref=e93]:
+          - generic [ref=e94]: ◆
+          - generic [ref=e95]: "🚀 Just Released: New K6 Performance Testing Masterclass is now live- Checkout in Course library"
+        - generic [ref=e96]:
+          - generic [ref=e97]: ◆
+          - generic [ref=e98]:
+            - text: "💼 Get Shortlisted by Recruiters: Take QA skill assessments on"
+            - link "TechSmartHire" [ref=e99] [cursor=pointer]:
+              - /url: https://techsmarthire.com
+            - text: and unlock real job opportunities
+        - generic [ref=e100]:
+          - generic [ref=e101]: ◆
+          - generic [ref=e102]:
+            - text: "🧪 New Automation Playground: Practice Web & API Automation on our"
+            - link "Full Stack Event Hub demo application" [ref=e103] [cursor=pointer]:
+              - /url: https://eventhub.rahulshettyacademy.com/
+        - generic [ref=e104]:
+          - generic [ref=e105]: ◆
+          - generic [ref=e106]: "🤖 Agentic AI is here: Claude Code-powered QA workflows now covered in the Gen AI & AI Agents Testing course — watch the new additions."
+        - generic [ref=e107]:
+          - generic [ref=e108]: ◆
+          - generic [ref=e109]: 🔥 ISTQB AI Testing course crosses 1,500 students in just 14 days — Surge in demand for Certs
+        - generic [ref=e110]:
+          - generic [ref=e111]: ◆
+          - generic [ref=e112]:
+            - text: "🎓 Limited-Time Access: Unlock 40+ QA & AI courses with"
+            - link "All-Access Membership" [ref=e113] [cursor=pointer]:
+              - /url: /all-access-subscription
+            - text: for just $99
+        - generic [ref=e114]:
+          - generic [ref=e115]: ◆
+          - generic [ref=e116]: "📈 Playwright Surge is Real: Learning consumption has increased by 250%+ in the last quarter"
+        - generic [ref=e117]:
+          - generic [ref=e118]: ─ ─ ─ ─ ─
+          - generic [ref=e119]:
+            - text: 📬 That's all for now —
+            - link "Subscribe to our Newsletter" [ref=e120] [cursor=pointer]:
+              - /url: https://courses.rahulshettyacademy.com/sign_up
+            - text: and get updates like these once a month.
+    - main [ref=e121]:
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - generic [ref=e128]: Trusted by 1 Million+ Students
+            - heading "An Academy to Learn & Shine in your QA/AI Career." [level=1] [ref=e129]:
+              - text: An Academy to
+              - text: Learn & Shine
+              - text: in your
+              - generic [ref=e130]: QA/AI Career.
+            - paragraph [ref=e133]: World-class QA & AI courses are where it starts — but this is more than a course platform. Follow curated learning paths, sharpen your skills on real-world practice applications, join a mentor-led Job Ready Program, and let a skill-first hiring platform put your verified abilities in front of recruiters who are actively hiring.
+          - generic [ref=e134]:
+            - button "Explore Your Options" [ref=e135] [cursor=pointer]
+            - link "All Access Subscription" [ref=e136] [cursor=pointer]:
+              - /url: /all-access-subscription
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - generic [ref=e139]: 1Million+
+              - generic [ref=e140]: Students
+            - generic [ref=e141]:
+              - generic [ref=e142]: "195"
+              - generic [ref=e143]: Countries
+            - generic [ref=e144]:
+              - generic [ref=e145]: 40+
+              - generic [ref=e146]: Courses
+            - generic [ref=e147]:
+              - generic [ref=e148]: 100%
+              - generic [ref=e149]: Job Ready
+        - button "Unmute video" [ref=e154] [cursor=pointer]:
+          - img [ref=e155]
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - heading "Ready to Transform Your QA Career?" [level=2] [ref=e165]
+          - paragraph [ref=e166]: Every stage of your QA journey has a home here — pick where you are and take the next step.
+        - generic [ref=e167]:
+          - link "All Access Subscription Content expert Unlock Every Course, Forever One investment. Every course — now and forever. Get unlimited lifetime access to all 40+ QA & AI courses, including every new course Rahul publishes. The smartest single move for your QA career. Get All-Access" [ref=e168] [cursor=pointer]:
+            - /url: /all-access-subscription
+            - generic [ref=e169]:
+              - generic [ref=e170]:
+                - img [ref=e172]
+                - generic [ref=e174]:
+                  - text: All Access Subscription
+                  - generic [ref=e175]: Content expert
+              - heading "Unlock Every Course, Forever" [level=3] [ref=e176]
+              - paragraph [ref=e177]: One investment. Every course — now and forever. Get unlimited lifetime access to all 40+ QA & AI courses, including every new course Rahul publishes. The smartest single move for your QA career.
+              - generic [ref=e178]:
+                - text: Get All-Access
+                - img [ref=e179]
+          - link "Learning Paths Curated Paths to Job-Readiness Skip the guesswork. Rahul Shetty has hand-picked and sequenced every course in these paths based on 15+ years of industry experience — so you build skills in the right order and arrive interview-ready. Explore Paths" [ref=e182] [cursor=pointer]:
+            - /url: /learning-paths
+            - generic [ref=e183]:
+              - generic [ref=e184]:
+                - img [ref=e186]
+                - generic [ref=e190]: Learning Paths
+              - heading "Curated Paths to Job-Readiness" [level=3] [ref=e191]
+              - paragraph [ref=e192]: Skip the guesswork. Rahul Shetty has hand-picked and sequenced every course in these paths based on 15+ years of industry experience — so you build skills in the right order and arrive interview-ready.
+              - generic [ref=e193]:
+                - text: Explore Paths
+                - img [ref=e194]
+          - link "QA Career Accelerator (Job-Oriented) From Learner to Hired in 45 Days Courses teach you the tools. The Job Ready Programme gets you the offer. A mentor-led, 3-phase journey with real project work, a 1:1 strategy session with Rahul, mock interviews, and direct visibility to recruiters who are actively hiring. Apply Now" [ref=e197] [cursor=pointer]:
+            - /url: /qa-career-accelerator-job-ready
+            - generic [ref=e198]:
+              - generic [ref=e199]:
+                - img [ref=e201]
+                - generic [ref=e206]:
+                  - text: QA Career Accelerator
+                  - generic [ref=e207]: (Job-Oriented)
+              - heading "From Learner to Hired in 45 Days" [level=3] [ref=e208]
+              - paragraph [ref=e209]: Courses teach you the tools. The Job Ready Programme gets you the offer. A mentor-led, 3-phase journey with real project work, a 1:1 strategy session with Rahul, mock interviews, and direct visibility to recruiters who are actively hiring.
+              - generic [ref=e210]:
+                - text: Apply Now
+                - img [ref=e211]
+          - link "Skill-First Hiring Platform Let Your Skills Speak for Themselves Forget cold applications. Take structured QA skill assessments on TechSmartHire, earn verified scores that recruiters trust, and get your profile surfaced directly to companies hiring in your area. Visit TechSmartHire New" [ref=e214] [cursor=pointer]:
+            - /url: https://techsmarthire.com
+            - generic [ref=e215]:
+              - generic [ref=e216]:
+                - img [ref=e218]
+                - generic [ref=e221]: Skill-First Hiring Platform
+              - heading "Let Your Skills Speak for Themselves" [level=3] [ref=e222]
+              - paragraph [ref=e223]: Forget cold applications. Take structured QA skill assessments on TechSmartHire, earn verified scores that recruiters trust, and get your profile surfaced directly to companies hiring in your area.
+              - generic [ref=e224]:
+                - text: Visit TechSmartHire
+                - img [ref=e225]
+              - generic [ref=e230]: New
+          - link "Practice Projects Learn by Testing Real Applications Theory only takes you so far. Practise on live applications built to simulate the bugs, edge cases, and test scenarios you'll actually face on the job — so when you step into an interview or a new role, you're already battle-tested. Start Practising" [ref=e232] [cursor=pointer]:
+            - /url: /practice
+            - generic [ref=e233]:
+              - generic [ref=e234]:
+                - img [ref=e236]
+                - generic [ref=e240]: Practice Projects
+              - heading "Learn by Testing Real Applications" [level=3] [ref=e241]
+              - paragraph [ref=e242]: Theory only takes you so far. Practise on live applications built to simulate the bugs, edge cases, and test scenarios you'll actually face on the job — so when you step into an interview or a new role, you're already battle-tested.
+              - generic [ref=e243]:
+                - text: Start Practising
+                - img [ref=e244]
+          - link "1:1 Mentorship Direct Guidance from Rahul Skip the generic advice. Get one-on-one time with Rahul Shetty — whether you're navigating a career pivot, stuck on a specific skill, or need a clear plan to reach your next role. Personalised strategy, not recycled answers. Book a Session" [ref=e247] [cursor=pointer]:
+            - /url: /mentorship
+            - generic [ref=e248]:
+              - generic [ref=e249]:
+                - img [ref=e251]
+                - generic [ref=e255]: 1:1 Mentorship
+              - heading "Direct Guidance from Rahul" [level=3] [ref=e256]
+              - paragraph [ref=e257]: Skip the generic advice. Get one-on-one time with Rahul Shetty — whether you're navigating a career pivot, stuck on a specific skill, or need a clear plan to reach your next role. Personalised strategy, not recycled answers.
+              - generic [ref=e258]:
+                - text: Book a Session
+                - img [ref=e259]
+        - generic [ref=e264]: Or go all-in
+        - generic [ref=e266]:
+          - generic [ref=e267]:
+            - img [ref=e268]
+            - text: Featured Deal
+          - generic [ref=e271]:
+            - generic [ref=e272]:
+              - heading "All-Access Membership" [level=3] [ref=e273]
+              - paragraph [ref=e274]:
+                - text: One investment. Every course — now and forever. Get unlimited lifetime access to
+                - strong [ref=e275]: all 40+ QA & AI courses
+                - text: ", including every new course Rahul publishes. The smartest single move you can make for your QA career."
+              - generic [ref=e276]:
+                - generic [ref=e277]:
+                  - img [ref=e278]
+                  - generic [ref=e280]: "4.8"
+                  - generic [ref=e281]: (50k+ reviews)
+                - generic [ref=e282]:
+                  - img [ref=e283]
+                  - generic [ref=e288]: 500k+ students
+                - generic [ref=e289]:
+                  - img [ref=e290]
+                  - generic [ref=e293]: Lifetime access
+              - generic [ref=e294]:
+                - generic [ref=e295]: $99
+                - generic [ref=e296]: $499
+                - generic [ref=e297]: 80% OFF
+              - button "Learn More" [ref=e299] [cursor=pointer]
+            - img "All-Access Membership Badge" [ref=e301]
+      - generic [ref=e303]:
+        - generic [ref=e304]:
+          - heading "Meet Your Instructor" [level=2] [ref=e305]
+          - paragraph [ref=e306]: Learn from one of the world's most recognized QA Automation experts
+        - generic [ref=e310]:
+          - generic [ref=e311]:
+            - generic [ref=e313]: RS
+            - generic [ref=e314]:
+              - link "LinkedIn" [ref=e315] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/rahul-shetty-venkatesh/
+                - generic [ref=e316]:
+                  - img [ref=e317]
+                  - text: LinkedIn
+              - link "Udemy Portfolio" [ref=e321] [cursor=pointer]:
+                - /url: https://www.udemy.com/user/rahul445
+                - generic [ref=e322]:
+                  - img [ref=e323]
+                  - text: Udemy Portfolio
+              - link "TechSmartHire" [ref=e326] [cursor=pointer]:
+                - /url: https://techsmarthire.com
+                - generic [ref=e327]:
+                  - img [ref=e328]
+                  - text: TechSmartHire
+              - link "YouTube" [ref=e331] [cursor=pointer]:
+                - /url: https://www.youtube.com/@RahulShettyAcademy
+                - generic [ref=e332]:
+                  - img [ref=e333]
+                  - text: YouTube
+              - link "Instagram" [ref=e336] [cursor=pointer]:
+                - /url: https://www.instagram.com/rahulshettyacademy_qa/
+                - generic [ref=e337]:
+                  - img [ref=e338]
+                  - text: Instagram
+          - generic [ref=e342]:
+            - heading "Rahul Shetty" [level=3] [ref=e343]
+            - paragraph [ref=e344]: QA Instructor | Founder of Rahul Shetty Academy, QASummit & TechSmartHire
+            - generic [ref=e345]:
+              - generic [ref=e346]:
+                - generic [ref=e347]: 1M+
+                - generic [ref=e348]: Students
+              - generic [ref=e349]:
+                - generic [ref=e350]: 30+
+                - generic [ref=e351]: Courses
+              - generic [ref=e352]:
+                - generic [ref=e353]: "4.6"
+                - generic [ref=e354]: Avg Rating
+              - generic [ref=e355]:
+                - generic [ref=e356]: "195"
+                - generic [ref=e357]: Countries
+            - paragraph [ref=e358]: "Rahul Shetty (aka Venkatesh) is one of Udemy's most successful QA instructors, with over 1 million students from 195 countries and 30+ courses spanning Selenium, Playwright, AI Testing, Postman, Cypress, Appium, and more. His teaching style — practical, no-fluff, real-world — has made him the go-to name for QA professionals at every stage of their career. Beyond online learning, Rahul organises QASummit — a series of successful international QA conferences that equip thousands of QA professionals with the latest skills every quarter. He also co-founded TechSmartHire — a skill-based hiring platform that connects verified QA professionals directly with recruiters based on demonstrated competency, not just credentials. His mission: not just to train QA professionals, but to get them hired."
+            - generic [ref=e359]:
+              - generic [ref=e360]:
+                - img [ref=e361]
+                - generic [ref=e364]: Founder of Rahul Shetty Academy — leading EdTech platform for QA training globally
+              - generic [ref=e365]:
+                - img [ref=e366]
+                - generic [ref=e369]: Co-founder of TechSmartHire — skill-based platform connecting QA talent with top recruiters
+              - generic [ref=e370]:
+                - img [ref=e371]
+                - generic [ref=e374]: Organizer of QASummit — international QA conferences upskilling thousands every quarter
+              - generic [ref=e375]:
+                - img [ref=e376]
+                - generic [ref=e379]: 15+ years of industry experience in QA & Test Automation
+              - generic [ref=e380]:
+                - img [ref=e381]
+                - generic [ref=e384]: Trained 1M+ QA professionals across 195 countries
+      - generic [ref=e385]:
+        - generic [ref=e387]:
+          - generic [ref=e388]: Success Stories
+          - heading "Learner success stories" [level=2] [ref=e389]
+          - paragraph [ref=e390]: Real outcomes from real learners worldwide.
+        - generic [ref=e392]:
+          - generic [ref=e393]:
+            - generic [ref=e394]:
+              - img [ref=e395]
+              - generic [ref=e398]:
+                - img [ref=e399]
+                - img [ref=e401]
+                - img [ref=e403]
+                - img [ref=e405]
+                - img [ref=e407]
+            - paragraph [ref=e409]: "\"Rahul's courses completely transformed my career. The practical approach and real-world projects helped me land my dream job at Microsoft. The AI testing module was particularly impressive!\""
+            - generic [ref=e410]:
+              - paragraph [ref=e411]: Sarah Johnson
+              - paragraph [ref=e412]: QA Engineer at Microsoft
+          - generic [ref=e413]:
+            - generic [ref=e414]:
+              - img [ref=e415]
+              - generic [ref=e418]:
+                - img [ref=e419]
+                - img [ref=e421]
+                - img [ref=e423]
+                - img [ref=e425]
+                - img [ref=e427]
+            - paragraph [ref=e429]: "\"Best investment I've made for my career. The Selenium and Playwright courses are incredibly detailed. Went from manual testing to automation lead in 6 months!\""
+            - generic [ref=e430]:
+              - paragraph [ref=e431]: Michael Chen
+              - paragraph [ref=e432]: Senior Test Automation Engineer
+          - generic [ref=e433]:
+            - generic [ref=e434]:
+              - img [ref=e435]
+              - generic [ref=e438]:
+                - img [ref=e439]
+                - img [ref=e441]
+                - img [ref=e443]
+                - img [ref=e445]
+                - img [ref=e447]
+            - paragraph [ref=e449]: "\"The comprehensive curriculum and lifetime access made all the difference. I now manage a team of 15 QA engineers. Thank you for the excellent training!\""
+            - generic [ref=e450]:
+              - paragraph [ref=e451]: Priya Sharma
+              - paragraph [ref=e452]: QA Manager at Amazon
+          - generic [ref=e453]:
+            - generic [ref=e454]:
+              - img [ref=e455]
+              - generic [ref=e458]:
+                - img [ref=e459]
+                - img [ref=e461]
+                - img [ref=e463]
+                - img [ref=e465]
+                - img [ref=e467]
+            - paragraph [ref=e469]: "\"Rahul's teaching style is exceptional. The API testing and performance testing modules helped me transition to a Test Architect role. Highly recommend!\""
+            - generic [ref=e470]:
+              - paragraph [ref=e471]: David Wilson
+              - paragraph [ref=e472]: Test Architect at Google
+          - generic [ref=e473]:
+            - generic [ref=e474]:
+              - img [ref=e475]
+              - generic [ref=e478]:
+                - img [ref=e479]
+                - img [ref=e481]
+                - img [ref=e483]
+                - img [ref=e485]
+                - img [ref=e487]
+            - paragraph [ref=e489]: "\"The courses are updated regularly with latest technologies. Started my own QA consulting business after completing the full stack testing program.\""
+            - generic [ref=e490]:
+              - paragraph [ref=e491]: Lisa Rodriguez
+              - paragraph [ref=e492]: Senior QA Consultant
+          - generic [ref=e493]:
+            - generic [ref=e494]:
+              - img [ref=e495]
+              - generic [ref=e498]:
+                - img [ref=e499]
+                - img [ref=e501]
+                - img [ref=e503]
+                - img [ref=e505]
+                - img [ref=e507]
+            - paragraph [ref=e509]: "\"From zero to hero in automation testing. The mentorship program was invaluable. Now leading automation initiatives at Netflix!\""
+            - generic [ref=e510]:
+              - paragraph [ref=e511]: Ahmed Hassan
+              - paragraph [ref=e512]: Lead QA Engineer at Netflix
+          - generic [ref=e513]:
+            - generic [ref=e514]:
+              - img [ref=e515]
+              - generic [ref=e518]:
+                - img [ref=e519]
+                - img [ref=e521]
+                - img [ref=e523]
+                - img [ref=e525]
+                - img [ref=e527]
+            - paragraph [ref=e529]: "\"Rahul's courses completely transformed my career. The practical approach and real-world projects helped me land my dream job at Microsoft. The AI testing module was particularly impressive!\""
+            - generic [ref=e530]:
+              - paragraph [ref=e531]: Sarah Johnson
+              - paragraph [ref=e532]: QA Engineer at Microsoft
+          - generic [ref=e533]:
+            - generic [ref=e534]:
+              - img [ref=e535]
+              - generic [ref=e538]:
+                - img [ref=e539]
+                - img [ref=e541]
+                - img [ref=e543]
+                - img [ref=e545]
+                - img [ref=e547]
+            - paragraph [ref=e549]: "\"Best investment I've made for my career. The Selenium and Playwright courses are incredibly detailed. Went from manual testing to automation lead in 6 months!\""
+            - generic [ref=e550]:
+              - paragraph [ref=e551]: Michael Chen
+              - paragraph [ref=e552]: Senior Test Automation Engineer
+          - generic [ref=e553]:
+            - generic [ref=e554]:
+              - img [ref=e555]
+              - generic [ref=e558]:
+                - img [ref=e559]
+                - img [ref=e561]
+                - img [ref=e563]
+                - img [ref=e565]
+                - img [ref=e567]
+            - paragraph [ref=e569]: "\"The comprehensive curriculum and lifetime access made all the difference. I now manage a team of 15 QA engineers. Thank you for the excellent training!\""
+            - generic [ref=e570]:
+              - paragraph [ref=e571]: Priya Sharma
+              - paragraph [ref=e572]: QA Manager at Amazon
+          - generic [ref=e573]:
+            - generic [ref=e574]:
+              - img [ref=e575]
+              - generic [ref=e578]:
+                - img [ref=e579]
+                - img [ref=e581]
+                - img [ref=e583]
+                - img [ref=e585]
+                - img [ref=e587]
+            - paragraph [ref=e589]: "\"Rahul's teaching style is exceptional. The API testing and performance testing modules helped me transition to a Test Architect role. Highly recommend!\""
+            - generic [ref=e590]:
+              - paragraph [ref=e591]: David Wilson
+              - paragraph [ref=e592]: Test Architect at Google
+          - generic [ref=e593]:
+            - generic [ref=e594]:
+              - img [ref=e595]
+              - generic [ref=e598]:
+                - img [ref=e599]
+                - img [ref=e601]
+                - img [ref=e603]
+                - img [ref=e605]
+                - img [ref=e607]
+            - paragraph [ref=e609]: "\"The courses are updated regularly with latest technologies. Started my own QA consulting business after completing the full stack testing program.\""
+            - generic [ref=e610]:
+              - paragraph [ref=e611]: Lisa Rodriguez
+              - paragraph [ref=e612]: Senior QA Consultant
+          - generic [ref=e613]:
+            - generic [ref=e614]:
+              - img [ref=e615]
+              - generic [ref=e618]:
+                - img [ref=e619]
+                - img [ref=e621]
+                - img [ref=e623]
+                - img [ref=e625]
+                - img [ref=e627]
+            - paragraph [ref=e629]: "\"From zero to hero in automation testing. The mentorship program was invaluable. Now leading automation initiatives at Netflix!\""
+            - generic [ref=e630]:
+              - paragraph [ref=e631]: Ahmed Hassan
+              - paragraph [ref=e632]: Lead QA Engineer at Netflix
+      - generic [ref=e635]:
+        - generic [ref=e636]:
+          - img [ref=e637]
+          - text: Exclusive Academy Access
+        - heading "JOIN OUR ACADEMY" [level=2] [ref=e639]
+        - paragraph [ref=e640]: Get access to exclusive monthly QA newsletter covering the latest QA & AI testing trends, job openings, new course offerings, and practice projects — completely free when you sign up.
+        - paragraph [ref=e641]: Oh, and you also get 2 premium courses for free for a limited time. Just search for below titles after signing up and enroll right away — no payment needed.
+        - generic [ref=e642]:
+          - generic [ref=e643]:
+            - img [ref=e644]
+            - generic [ref=e646]: Java Design Patterns for Test Framework
+          - generic [ref=e647]:
+            - img [ref=e648]
+            - generic [ref=e651]: SDET/QA Automation Interview Kit + Java Logic Programs
+        - generic [ref=e652]:
+          - link "JOIN NOW - FREE ACCESS" [ref=e653] [cursor=pointer]:
+            - /url: https://courses.rahulshettyacademy.com/sign_up
+          - paragraph [ref=e654]:
+            - img [ref=e655]
+            - text: Limited time offer - Usually $197, now FREE!
+    - generic [ref=e658]:
+      - generic [ref=e659]:
+        - heading "Frequently Asked Questions" [level=2] [ref=e660]
+        - paragraph [ref=e661]: Find answers to common questions about our platform and courses
+      - generic [ref=e664]:
+        - heading "What does Rahul Shetty Academy offer?" [level=3] [ref=e666]:
+          - button "What does Rahul Shetty Academy offer?" [ref=e667] [cursor=pointer]:
+            - generic [ref=e668]: What does Rahul Shetty Academy offer?
+            - img [ref=e669]
+        - heading "Who is Rahul Shetty?" [level=3] [ref=e672]:
+          - button "Who is Rahul Shetty?" [ref=e673] [cursor=pointer]:
+            - generic [ref=e674]: Who is Rahul Shetty?
+            - img [ref=e675]
+        - heading "Are these courses good for beginners?" [level=3] [ref=e678]:
+          - button "Are these courses good for beginners?" [ref=e679] [cursor=pointer]:
+            - generic [ref=e680]: Are these courses good for beginners?
+            - img [ref=e681]
+        - heading "Do I get certificates after completing courses?" [level=3] [ref=e684]:
+          - button "Do I get certificates after completing courses?" [ref=e685] [cursor=pointer]:
+            - generic [ref=e686]: Do I get certificates after completing courses?
+            - img [ref=e687]
+        - heading "How do I enroll in a course?" [level=3] [ref=e690]:
+          - button "How do I enroll in a course?" [ref=e691] [cursor=pointer]:
+            - generic [ref=e692]: How do I enroll in a course?
+            - img [ref=e693]
+        - heading "Is content available on mobile devices?" [level=3] [ref=e696]:
+          - button "Is content available on mobile devices?" [ref=e697] [cursor=pointer]:
+            - generic [ref=e698]: Is content available on mobile devices?
+            - img [ref=e699]
+        - heading "What topics are covered?" [level=3] [ref=e702]:
+          - button "What topics are covered?" [ref=e703] [cursor=pointer]:
+            - generic [ref=e704]: What topics are covered?
+            - img [ref=e705]
+        - heading "Is there community support?" [level=3] [ref=e708]:
+          - button "Is there community support?" [ref=e709] [cursor=pointer]:
+            - generic [ref=e710]: Is there community support?
+            - img [ref=e711]
+    - contentinfo [ref=e713]:
+      - generic [ref=e714]:
+        - generic [ref=e715]:
+          - generic [ref=e716]:
+            - generic [ref=e717]:
+              - heading "RAHUL SHETTY" [level=3] [ref=e718]
+              - paragraph [ref=e719]: Transforming careers through comprehensive QA testing education. Join 1M+ learners worldwide.
+            - generic [ref=e720]:
+              - heading "Connect us on Socials" [level=4] [ref=e721]
+              - generic [ref=e722]:
+                - link [ref=e723] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCgx5SDcUQWCQ_1CNneQzCRw
+                  - img [ref=e724]
+                - link [ref=e727] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/in/rahul-shetty-venkatesh/
+                  - img [ref=e728]
+                - link [ref=e732] [cursor=pointer]:
+                  - /url: https://www.instagram.com/rahulshettyofficial_venkat/
+                  - img [ref=e733]
+          - generic [ref=e736]:
+            - heading "Navigation" [level=4] [ref=e737]
+            - generic [ref=e738]:
+              - link "All-Access" [ref=e739] [cursor=pointer]:
+                - /url: /all-access-subscription
+              - link "Learning Paths" [ref=e740] [cursor=pointer]:
+                - /url: /learning-paths
+              - link "Mentorship" [ref=e741] [cursor=pointer]:
+                - /url: /mentorship
+              - link "Career Accelerator" [ref=e742] [cursor=pointer]:
+                - /url: /qa-career-accelerator-job-ready
+              - link "AI Learning PathNEW" [ref=e743] [cursor=pointer]:
+                - /url: /ai-learning-path
+              - link "Practice" [ref=e744] [cursor=pointer]:
+                - /url: /practice
+              - link "Meet ups" [ref=e745] [cursor=pointer]:
+                - /url: https://qasummit.org
+              - link "Blog" [ref=e746] [cursor=pointer]:
+                - /url: https://rahulshettyacademy.com/blog/
+          - generic [ref=e747]:
+            - heading "Popular Courses" [level=4] [ref=e748]
+            - generic [ref=e749]:
+              - link "Selenium WebDriver" [ref=e750] [cursor=pointer]:
+                - /url: https://courses.rahulshettyacademy.com/p/selenium-webdriver-interview-questions-tutorial-1
+              - link "Playwright Testing" [ref=e751] [cursor=pointer]:
+                - /url: https://courses.rahulshettyacademy.com/p/playwright-js-ts-automation-testing-from-scratch-framework
+              - link "API Testing" [ref=e752] [cursor=pointer]:
+                - /url: https://courses.rahulshettyacademy.com/p/rest-api-automation-rest-assured-java
+              - link "AI Agents" [ref=e753] [cursor=pointer]:
+                - /url: https://courses.rahulshettyacademy.com/p/learn-agentic-ai-build-multi-agent-automation-workflow
+              - link "AI Testing Tools" [ref=e754] [cursor=pointer]:
+                - /url: https://courses.rahulshettyacademy.com/p/learn-generativen-ai-in-software-testing
+              - link "Browse All Courses" [ref=e755] [cursor=pointer]:
+                - /url: https://courses.rahulshettyacademy.com/courses
+          - generic [ref=e756]:
+            - heading "Support" [level=4] [ref=e757]
+            - generic [ref=e758]:
+              - link "Student Login" [ref=e759] [cursor=pointer]:
+                - /url: https://courses.rahulshettyacademy.com/sign_in
+              - link "Contact Us" [ref=e760] [cursor=pointer]:
+                - /url: /contact-us
+              - link "Help Center" [ref=e761] [cursor=pointer]:
+                - /url: "#"
+              - link "Community" [ref=e762] [cursor=pointer]:
+                - /url: "#"
+              - link "Terms of Service" [ref=e763] [cursor=pointer]:
+                - /url: "#"
+              - link "Privacy Policy" [ref=e764] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e766]:
+          - generic [ref=e767]:
+            - paragraph [ref=e768]: © 2026 Rahul Shetty Academy. All rights reserved.
+            - generic [ref=e769]: •
+            - generic [ref=e771]: Built with ♥ for testers worldwide.
+          - generic [ref=e772]:
+            - generic [ref=e773]: contact@rahulshettyacademy.com
+            - generic [ref=e774]:
+              - img [ref=e775]
+              - generic [ref=e778]: Trusted by 1M+ QA Engineers
